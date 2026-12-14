@@ -1,0 +1,13 @@
+.map { height: 320px; border-radius: 10px; margin: 8px 0 16px; z-index: 0; }
+.hero { text-align: center; padding-top: 50px; }
+.hero h1 { font-size: 46px; margin-bottom: 8px; }
+.hero p { color: #94a3b8; font-size: 18px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; text-align: left; margin-top: 40px; }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+button.alt { background: #334155; }
+button:disabled { opacity: .6; cursor: wait; }
+.lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: flex; align-items: center; justify-content: center; z-index: 2000; cursor: zoom-out; }
+.lightbox img { max-width: 92%; max-height: 92%; border-radius: 8px; }
+.imgs img { cursor: zoom-in; }
+.filters { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+a.maplink { color: #60a5fa; font-size: 13px; }
